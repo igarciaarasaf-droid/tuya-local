@@ -1,0 +1,291 @@
+name: Temperature controller
+products:
+- id: 0nevrxzyy5onti55
+  model: ZFX-WT01
+entities:
+- entity: sensor
+  name: Temperatura actual
+  class: temperature
+  dps:
+  - id: 101
+    type: integer
+    name: sensor
+    unit: C
+    class: measurement
+- entity: number
+  name: Consigna
+  class: temperature
+  dps:
+  - id: 103
+    type: integer
+    name: value
+    unit: C
+    range:
+      min: 0
+      max: 200
+    mapping:
+    - step: 1
+- entity: sensor
+  name: Temperatura Fahrenheit (probable)
+  category: diagnostic
+  dps:
+  - id: 102
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP104
+  category: diagnostic
+  dps:
+  - id: 104
+    type: integer
+    name: sensor
+- entity: sensor
+  name: Parametro OFT/OFE
+  category: diagnostic
+  dps:
+  - id: 105
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP106
+  category: diagnostic
+  dps:
+  - id: 106
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP107
+  category: diagnostic
+  dps:
+  - id: 107
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP108
+  category: diagnostic
+  dps:
+  - id: 108
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP109
+  category: diagnostic
+  dps:
+  - id: 109
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP110
+  category: diagnostic
+  dps:
+  - id: 110
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP111
+  category: diagnostic
+  dps:
+  - id: 111
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP112
+  category: diagnostic
+  dps:
+  - id: 112
+    type: integer
+    name: sensor
+- entity: binary_sensor
+  name: DP113
+  category: diagnostic
+  dps:
+  - id: 113
+    type: boolean
+    name: sensor
+- entity: binary_sensor
+  name: Equipo encendido
+  category: diagnostic
+  dps:
+  - id: 114
+    type: boolean
+    name: sensor
+    mapping:
+    - dps_val: false
+      value: true
+    - dps_val: true
+      value: false
+- entity: sensor
+  name: Modo calefaccion refrigeracion
+  category: diagnostic
+  dps:
+  - id: 115
+    type: string
+    name: sensor
+- entity: binary_sensor
+  name: Salida activa
+  category: diagnostic
+  dps:
+  - id: 116
+    type: boolean
+    name: sensor
+- entity: sensor
+  name: Retardo dLY
+  category: diagnostic
+  dps:
+  - id: 117
+    type: integer
+    name: sensor
+- entity: sensor
+  name: Unidad de temperatura
+  category: diagnostic
+  dps:
+  - id: 119
+    type: string
+    name: sensor
+- entity: binary_sensor
+  name: DP120
+  category: diagnostic
+  dps:
+  - id: 120
+    type: boolean
+    name: sensor
+- entity: binary_sensor
+  name: DP121
+  category: diagnostic
+  dps:
+  - id: 121
+    type: boolean
+    name: sensor
+- entity: binary_sensor
+  name: DP122
+  category: diagnostic
+  dps:
+  - id: 122
+    type: boolean
+    name: sensor
+- entity: sensor
+  name: Parametro H/C segundo valor
+  category: diagnostic
+  dps:
+  - id: 123
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP124
+  category: diagnostic
+  dps:
+  - id: 124
+    type: integer
+    name: sensor
+- entity: sensor
+  name: Parametro H/C tercer valor
+  category: diagnostic
+  dps:
+  - id: 125
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP126
+  category: diagnostic
+  dps:
+  - id: 126
+    type: integer
+    name: sensor
+- entity: sensor
+  name: DP127
+  category: diagnostic
+  dps:
+  - id: 127
+    type: string
+    name: sensor
+- entity: binary_sensor
+  name: Avisador acustico
+  category: diagnostic
+  dps:
+  - id: 128
+    type: boolean
+    name: sensor
+- entity: binary_sensor
+  name: DP129
+  category: diagnostic
+  dps:
+  - id: 129
+    type: boolean
+    name: sensor
+- entity: sensor
+  name: DP130
+  category: diagnostic
+  dps:
+  - id: 130
+    type: integer
+    name: sensor
+- entity: binary_sensor
+  name: DP131
+  category: diagnostic
+  dps:
+  - id: 131
+    type: boolean
+    name: sensor
+- entity: sensor
+  name: DP132
+  category: diagnostic
+  dps:
+  - id: 132
+    type: integer
+    name: sensor
+- entity: binary_sensor
+  name: DP133
+  category: diagnostic
+  dps:
+  - id: 133
+    type: boolean
+    name: sensor
+- entity: sensor
+  name: DP134
+  category: diagnostic
+  dps:
+  - id: 134
+    type: integer
+    name: sensor
+- entity: binary_sensor
+  name: DP135
+  category: diagnostic
+  dps:
+  - id: 135
+    type: boolean
+    name: sensor
+- entity: binary_sensor
+  name: DP136
+  category: diagnostic
+  dps:
+  - id: 136
+    type: boolean
+    name: sensor
+- entity: sensor
+  name: DP137
+  category: diagnostic
+  dps:
+  - id: 137
+    type: integer
+    name: sensor
+- entity: binary_sensor
+  name: DP138
+  category: diagnostic
+  dps:
+  - id: 138
+    type: boolean
+    name: sensor
+- entity: sensor
+  name: DP139
+  category: diagnostic
+  dps:
+  - id: 139
+    type: integer
+    name: sensor
+- entity: binary_sensor
+  name: DP140
+  category: diagnostic
+  dps:
+  - id: 140
+    type: boolean
+    name: sensor
